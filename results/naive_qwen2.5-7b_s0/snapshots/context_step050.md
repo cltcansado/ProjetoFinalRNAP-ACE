@@ -1,0 +1,26 @@
+Updated Notes:
+- **Loading Data**: Ensure that column names are correctly referenced when loading data. Always print the columns to verify their names before proceeding with analysis. Verify that date columns are in datetime format to avoid errors.
+- **Handling Missing Values**: Use appropriate strategies for handling missing values, such as imputation or replacement, depending on the context and nature of the data. For categorical variables like `Self_Employed`, replace missing values with a common category (e.g., 'No'). For numerical columns like `LoanAmount`, use statistical measures like median to fill in missing values.
+- **Summary Statistics Calculation**: When calculating summary statistics after preprocessing, ensure that all operations are correctly applied and rounded appropriately. Verify the results by comparing them with expected outcomes or previous analyses.
+- **Data Preprocessing Steps**: Document each step of data preprocessing clearly, including how missing values were handled and any transformations performed on features. This documentation helps in understanding the impact of preprocessing steps on the dataset's characteristics.
+- **Impact Analysis**: Compare summary statistics before and after handling missing values to understand the impact of these changes. Use this information to make informed decisions about further analysis or model training.
+- **Model Selection and Training**: Choose an appropriate machine learning model based on the problem requirements, ensuring that it is suitable for classification tasks. For instance, use a Random Forest Classifier with default settings when classifying asset prices into categories.
+- **Feature Engineering and Importance**: Carefully select features relevant to the target variable and ensure they are appropriately scaled or transformed if necessary. Use feature importance measures like Gini importance to identify top contributing features, which can guide further analysis or model refinement.
+- **Distribution Analysis**: To check if a distribution follows a normal distribution, calculate statistical measures such as skewness. If the absolute value of skewness is less than 0.5, consider the distribution normal; otherwise, it is not normal. Document this process and any thresholds used for future reference.
+- **Outlier Detection Using IQR Method**: Use the interquartile range (IQR) method to identify outliers in numerical data. Calculate Q1 and Q3, then determine the lower and upper bounds as `Q1 - 1.5*IQR` and `Q3 + 1.5*IQR`, respectively. Any value outside these bounds is considered an outlier. Count the number of outliers according to this method.
+- **Date Column Handling**: Always ensure date columns are properly formatted as datetime objects before performing time-related operations such as day-of-week extraction.
+
+General Lessons Learned:
+1. **Consistency in Handling Missing Values**: It is crucial to handle missing values consistently across similar columns, ensuring that the same strategy (e.g., imputation with median) is applied where appropriate.
+2. **Verification of Results**: Always verify and compare results after preprocessing steps to ensure accuracy and consistency. This practice helps in identifying any potential issues early in the analysis process.
+3. **Documentation of Preprocessing Steps**: Documenting each step taken during data preprocessing, including how missing values were handled, is essential for reproducibility and understanding the impact on subsequent analyses.
+4. **Correct Use of Mathematical Functions**: Ensure that mathematical functions are used correctly (e.g., using `** 0.5` instead of `.sqrt()` to calculate square roots) to avoid errors in calculations.
+5. **Model Selection and Feature Importance**: Select an appropriate model based on the problem requirements, and use feature importance measures to identify top contributing features for better understanding and model refinement.
+6. **Statistical Measures for Distribution Analysis**: Utilize statistical measures like skewness to analyze distributional properties of data. Document any thresholds or criteria used in such analyses.
+7. **Proper Z-Score Calculation and Interpretation**: Ensure that the correct standard deviation method (population vs. sample) is used when calculating Z-scores, and set appropriate thresholds for identifying outliers.
+8. **Proper Date Column Handling**: Always ensure date columns are properly formatted as datetime objects before performing time-related operations to avoid errors in data analysis.
+9. **Outlier Detection Using IQR Method**: Use the interquartile range (IQR) method effectively to identify and count outliers, ensuring that the correct bounds are calculated and applied.
+10. **Correct Final Answer Formatting**: Always format your final answer according to the required structure, ensuring that all values are rounded appropriately.
+
+**New General Lesson:**
+- **Check Output Before Final Answer**: Ensure you review the output of your code execution before providing a final answer to avoid errors in formatting or logic.

@@ -1,0 +1,8 @@
+model,tag,probe_arm,n_tasks,acc_static,acc_probe,delta_pp,wins,losses,mcnemar_p,cite_rate,acc_when_cited,acc_when_not_cited,answered_static,answered_probe,exec_err_static,exec_err_probe,code_turns_static,code_turns_probe,static_run,probe_run
+qwen2.5:3b,,frozen,132,0.1667,0.1439,-2.2727,7,10,0.6291,0.6970,0.1957,0.0250,0.9848,0.9848,0.5914,0.7278,4.1667,4.2879,static_qwen2.5-3b_s0_from125,frozen_qwen2.5-3b_s0_P-ace7b_step125_from125
+qwen2.5:1.5b,,frozen,132,0.2500,0.2576,0.7576,23,22,1.0000,0.0152,0.0000,0.2615,0.7424,0.8712,0.5770,0.6331,2.0530,2.6667,static_qwen2.5-1.5b_s0_from125,frozen_qwen2.5-1.5b_s0_P-ace7b_step125_from125
+llama3.2:3b,,frozen,132,0.3788,0.4394,6.0606,18,10,0.1849,0.5227,0.5507,0.3175,0.9924,1.0000,0.4436,0.3987,3.1970,2.6818,static_llama3.2-3b_s0_from125,frozen_llama3.2-3b_s0_P-ace7b_step125_from125
+llama3.1:8b,,frozen,132,0.5833,0.6061,2.2727,15,12,0.7011,0.9924,0.6031,1.0000,0.9924,1.0000,0.3124,0.2832,3.1591,2.5000,static_llama3.1-8b_s0_from125,frozen_llama3.1-8b_s0_P-ace7b_step125_from125
+qwen2.5:7b,,frozen,132,0.6515,0.6591,0.7576,16,15,1.0000,0.3030,0.6750,0.6522,0.9924,0.9773,0.2294,0.2226,2.2273,2.1894,static_qwen2.5-7b_s0,frozen_qwen2.5-7b_s0_P-ace7b_step125_from125
+qwen2.5:7b,,placebo,132,0.6515,0.6288,-2.2727,13,16,0.7111,0.0455,0.8333,0.6190,0.9924,0.9924,0.2294,0.3269,2.2273,2.5152,static_qwen2.5-7b_s0,frozen_qwen2.5-7b_s0_P-placebo_step125_from125
+qwen2.5:14b,colabT4,frozen,132,0.7045,0.7500,4.5455,14,8,0.2863,0.9924,0.7557,0.0000,1.0000,1.0000,0.1582,0.1369,3.1667,2.6742,static_qwen2.5-14b_s0_from125_colabT4,frozen_qwen2.5-14b_s0_P-ace7b_step125_from125_colabT4

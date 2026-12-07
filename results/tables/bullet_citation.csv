@@ -1,0 +1,13 @@
+run,n_cited,acc_cited,n_not_cited,acc_not_cited
+ace_qwen2.5-7b_s0,82,0.5854,174,0.7586
+ace_qwen2.5-7b_s0_C-qwen3-14b,76,0.4605,180,0.6889
+ace_qwen2.5-7b_s0_R-qwen3-14b,87,0.7126,169,0.6450
+ace_qwen2.5-7b_s1,76,0.7105,180,0.6944
+ace_rag_qwen2.5-7b_s0,36,0.5000,220,0.6909
+frozen_llama3.1-8b_s0_P-ace7b_step125_from125,130,0.6000,1,1.0000
+frozen_llama3.2-3b_s0_P-ace7b_step125_from125,68,0.5441,63,0.3175
+frozen_qwen2.5-1.5b_s0_P-ace7b_step125_from125,2,0.0000,129,0.2636
+frozen_qwen2.5-14b_s0_P-ace7b_step125_from125_colabT4,130,0.7538,1,0.0000
+frozen_qwen2.5-3b_s0_P-ace7b_step125_from125,91,0.1978,40,0.0250
+frozen_qwen2.5-7b_s0_P-ace7b_step125_from125,40,0.6750,91,0.6484
+frozen_qwen2.5-7b_s0_P-placebo_step125_from125,6,0.8333,125,0.6160
